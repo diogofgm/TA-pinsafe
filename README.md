@@ -7,3 +7,5 @@ Documentation
 -------------
 Documentation can be found at:
 https://ta-pinsafe.readthedocs.io/en/latest/
+
+![Alt](https://repobeats.axiom.co/api/embed/e984b879f74148a81d8cf2e51e6dfa2246863ed1.svg "Repobeats analytics image")
