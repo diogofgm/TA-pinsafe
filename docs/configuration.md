@@ -13,9 +13,10 @@ nav_order: 5
 
 ### Receiving syslogs on Splunk
 
-NOTE: Its recommended to use a separate and dedicated syslog solution (e.g. rsyslog, syslog-ng, etc).
+{: .important }
+> It's recommended to use a separate and dedicated syslog solution (e.g. rsyslog, syslog-ng, etc).
 
-- Configure new TCP port (e.g. 514) pointing to the new index using the "pinsafe" sourcetype
+- Configure new UDP port (e.g. 514) pointing to the new index using the "pinsafe" sourcetype
 
 ```
 [udp://<ip_address>:<port>]
@@ -29,3 +30,12 @@ disabled = 0
 
 ### Monitoring log files
 - Configure a new file monitor input pointing to the new index using the "pinsafe" sourcetype
+
+{: .note }
+> For events with an RFC 3339 timestamp (e.g. from rsyslog) use the `pinsafe:rfc3339` sourcetype instead.
+
+## PINsafe
+
+- Configure syslog outputs
+
+For more information please refer to the [PINsafe documentation](https://kb.swivelsecure.com/w/index.php/Splunk).

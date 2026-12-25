@@ -5,6 +5,10 @@ nav_order: 2
 ---
 # Release Notes
 
+## v1.3.3 - October 2026
+
+- Version bump
+
 ## v1.3.2 - May 2024
 
 - version bump to comply with new Splunk AppInspect checks
